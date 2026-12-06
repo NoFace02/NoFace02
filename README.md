@@ -1,51 +1,40 @@
-# Hi, I'm NoFace02 👋
+# Hi, I'm Marian
 
-I'm a beginner web developer building projects and learning by doing. My current focus is creating clean, responsive websites and strengthening my programming foundations.
+Junior developer in Helsinki, studying at Digitalents Academy (Stadin AO). My strongest area is **AI-assisted development**: I design workflows where AI coding agents plan, build, review and test software, and I check their work.
 
-## What I'm learning
+[Portfolio](https://sebnox.com/portfolio/) · [sebnox.com](https://sebnox.com/)
 
-- HTML and CSS
-- JavaScript fundamentals
-- Go fundamentals
-- C# fundamentals
-- Linux fundamentals and command-line skills
-- AI-assisted development workflows
+## What I'm building
 
-## Currently exploring
+**[aipanel](https://sebnox.com/portfolio/projects/aipanel/)**: a self-hosted platform where a team of AI agents (Lead, Planner, Worker, Reviewer, QA) takes a ticket from a request to a reviewed, tested pull request on GitHub, while a person follows and steers the work. It has a task board, a live agent view, a timeline, chat with the Lead agent and cost tracking per model. I built it together with AI agents (React, TypeScript, Node.js, SQLite), and it runs in Docker on my own server. The code is private; screenshots are on my portfolio.
 
-- TypeScript, Node.js, and React
-- Building responsive web interfaces
-- Connecting front ends to APIs
+**[Varkveil website](https://varkveil.com/)**: the website for my mentor's indie game, which he let me build as real practice. A responsive site made from his art and some of his UI elements.
 
-## AI-assisted development
+**[sebnox.com](https://sebnox.com/)**: the site and portfolio for the web design business I am starting, self-hosted with automatic deploys from GitHub.
 
-I use agentic AI tools as part of my development workflow to plan features, explore solutions, prototype interfaces, debug issues, and improve code. I treat AI as a practical collaborator: I review and test its output while focusing on the architectural decisions, trade-offs, and role each part plays in the broader system. I'm especially interested in software architecture and how well-designed pieces work together to create a complete product.
+## Skills
 
-## Projects
+- **AI-assisted development:** Claude Code and OpenAI Codex, multi-agent workflows, clear tasks for agents, reviewing their output, keeping AI cost down.
+- **Strong:** HTML, CSS, responsive layouts.
+- **Learning:** TypeScript, React, Go, JavaScript, Node.js, C#.
+- **Tools I use in my projects:** Git and GitHub, Docker, Linux servers, GitHub Actions.
 
-### Web development
+## Practice projects
 
-- [Web Calculator](https://github.com/NoFace02/WebCalculator) — A browser-based calculator project.
-- [Clipboard Landing Page](https://github.com/NoFace02/clipboard-landing-page-master) — A responsive landing-page implementation.
-- [Generic Mechanic Shop](https://github.com/NoFace02/generic-mechanic-shop) — A website project for a mechanic-shop concept.
+Web:
 
-### C#
+- [Generic Restaurant Website](https://github.com/NoFace02/GenericRestaurantWebsite): multi-page restaurant site in Finnish and English.
+- [Todo app](https://github.com/NoFace02/todo): a Frontend Mentor challenge.
+- [Web Calculator](https://github.com/NoFace02/WebCalculator): a calculator in the browser.
+- [Forma Store Admin](https://github.com/NoFace02/forma-store-admin): a dashboard mockup I made to experiment with AI tools.
 
-- [Simple Console Calculator](https://github.com/NoFace02/Simple-Console-Calculator) — A calculator made for the console.
-- [Simple Banking System](https://github.com/NoFace02/Simple-Banking-System) — A console application that explores basic banking operations.
-- [Rock Paper Scissors](https://github.com/NoFace02/Rock-Paper-Scissors) — A console version of the classic game.
-- [HiLow Console Game](https://github.com/NoFace02/HiLow-console-game) — A number-guessing console game.
+C# console apps:
 
-### AI-assisted projects
+- [Simple Console Calculator](https://github.com/NoFace02/Simple-Console-Calculator)
+- [Simple Banking System](https://github.com/NoFace02/Simple-Banking-System)
+- [Rock Paper Scissors](https://github.com/NoFace02/Rock-Paper-Scissors)
+- [HiLow Console Game](https://github.com/NoFace02/HiLow-console-game)
 
-- [Forma Store Admin](https://github.com/NoFace02/forma-store-admin) — An admin-dashboard project built with an AI-assisted workflow.
+## Languages
 
-## Currently building
-
-I'm developing a private player portal for a game my partner is making. Built with Next.js, React, TypeScript, and Tailwind CSS, it uses secure server-side API routes to connect the website with the game server. It is helping me practice responsive design, API integration, and the overall process of turning an idea into a working website. More details will be shared when it is ready.
-
-## Goals
-
-- Build more complete web projects.
-- Write clearer, more maintainable code.
-- Keep learning JavaScript, Go, and C#.
+Romanian (native) · English (B2–C1) · Finnish (A1)
